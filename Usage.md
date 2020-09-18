@@ -1,3 +1,13 @@
+## Operating System Differences
+The difference between operating systems for this program is the command used to run and install the requirements. to check which command you need to use, run these commands until one returns something like `Python 3.8.x`:
+* `python -V`
+* `py -V`
+* `python3 -V`
+* `python3.8 -V`
+If none of those work then you don't have python installed correctly. To fix this for windows, just uninstall and reinstall python but make sure to check "add python 3.8.x to path" on the first screen.
+
+**this section is under construction**
+
 ## LINUX USAGE
 The Linux usage steps are written for Ubuntu 20.04. Different operating systems may have different steps. You should follow the Linux setup guide if you are configuring MCsniperPY on a VPS. You can buy VPS from Vultr using [my referral link](https://www.vultr.com/?ref=8671284-6G) for $100 free credit. You can also use any other VPS provider. If you choose to purchase a VPS, make sure to set up a root password rather than using SSH keys.
 1. Open a command prompt/terminal window.
