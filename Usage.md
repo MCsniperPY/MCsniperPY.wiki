@@ -4,6 +4,7 @@ The difference between operating systems for this program is the command used to
 * `py -V`
 * `python3 -V`
 * `python3.8 -V`
+
 If none of those work then you don't have python installed correctly. To fix this for windows, just uninstall and reinstall python but make sure to check "add python 3.8.x to path" on the first screen.
 
 **this section is under construction**
