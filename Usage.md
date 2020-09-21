@@ -25,7 +25,7 @@ The Linux usage steps are written for Ubuntu 20.04. Different operating systems 
 `pip3 install -r requirements.txt`  
 `apt-get install chrony`  
 `chronyd -q`  
-5. Type `>generate` in #bot-commands to receive a webhook that will announce your snipes to the Discord server. A Disord bot will DM you a code. Copy this code in its entirety.
+5. Type `>generate` in #bot-commands to receive a webhook that will announce your snipes to the [MCsniperPY Discord server](https://discord.gg/jZm4qNF). A Disord bot will DM you a code. Copy this code in its entirety.
 6. Switch to the command prompt/terminal and type `nano /etc/snipe/MCsniperPY/webhook.txt`
 7. Paste the code by right-clicking inside of the window. If the code is not pasted after right-clicking, try <kbd>Ctrl</kbd> + <kbd>V</kbd> and <kbd>Shift</kbd> + <kbd>Ins</kbd>
 8. Save the file by pressing <kbd>Ctrl</kbd> + <kbd>X</kbd>. Press <kbd>Y</kbd>, then press <kbd>Enter</kbd> to commit your changes.
