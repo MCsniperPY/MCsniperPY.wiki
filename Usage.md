@@ -24,7 +24,7 @@ The Linux usage steps are written for Ubuntu 20.04. Different operating systems 
 `cd /etc/snipe/MCsniperPY`  
 `apt-get install python3-pip`  
 `apt update`  
-`pip3 install -r requirements.txt`  
+`python3 -m pip install -r requirements.txt`  
 `apt-get install chrony`  
 `chronyd -q`  
 5. Type `>generate` in #bot-commands to receive a webhook that will announce your snipes to the [MCsniperPY Discord server](https://discord.gg/jZm4qNF). A Disord bot will DM you a code. Copy this code in its entirety.
