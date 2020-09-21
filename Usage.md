@@ -65,8 +65,10 @@ The Windows usage steps are written for Windows 10. Different versions may have 
 5. Type `cd MCsniperPY`. This will change the directory from the Desktop to the folder of MCsniperPY. Whenever you want the sniper to run again you will have to navigate to the directory of MCsniperPY in your terminal. If you exactly followed these instructions, you will have to type `cd Desktop\MCsniperPY`.
 6. Now, go to the [operating system differences](https://github.com/Kqzz/MCsniperPY/wiki/Usage#operating-system-differences) section and follow the instructions.
 7. Run `<python> -m pip install -r requirements.txt` in the same command prompt as before, to install the requirements.
+8. sync your clock. A good method to do this is using dimension 4, more info [here](https://www.groovypost.com/howto/synchronize-clock-windows-10-with-internet-atomic-time/) (Look for the dimension 4 section). **do this before every snipe**.
 8. Run `<python> snipe.py`; this will start the sniper. it should have a message about "accounts.txt not found | creating one." This means it was successful.
 9. Open the file that was created (`accounts.txt`) in notepad or another text editor.
 10. Place your account(s) in that file in the format `email:pass` or if the account has security questions `email:pass:answer1:answer2:answer3`
+11. Press enter (in the terminal with the sniper), select 1 or 2 (sniping or blocking), the target name, and the custom delay (#info in the discord server), then it will start attempting to start the name. Wait until 55 seconds before the name becomes available for it to say `[info] setup complete`. After that, you should see some info on requests send in the terminal. This is *receiving* requests, not *sending*. 
 ***
 ## MACOS USAGE
