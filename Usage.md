@@ -58,7 +58,15 @@ You can also watch a tutorial video that will give a brief overview of VPS setup
 ***
 ## WINDOWS USAGE
 The Windows usage steps are written for Windows 10. Different versions may have different steps.
-1. Install python 3.8.5 from [this link](https://www.python.org/downloads/) and git from [this link](https://git-scm.com/downloads)
-1. Open a Powershell or CMD window.
+1. Install python 3.8.5 from [this link](https://www.python.org/downloads/) and git from [this link](https://git-scm.com/downloads).
+2. Open a Powershell or CMD window.
+3. You will see a directory such as: `C:\Users\<name>`. If you want to download the sniper to that location you can, but I recommend downloading it to somewhere like your desktop. To do this, type the command `cd Desktop`, this will change the directory to the desktop!
+4. Type `git clone https://github.com/Kqzz/MCsniperPY.git`. This will download the sniper.
+5. Type `cd MCsniperPY`. This will change the directory from the Desktop to the folder of MCsniperPY. Whenever you want the sniper to run again you will have to navigate to the directory of MCsniperPY in your terminal. If you exactly followed these instructions, you will have to type `cd Desktop\MCsniperPY`.
+6. Now, go to the [operating system differences](https://github.com/Kqzz/MCsniperPY/wiki/Usage#operating-system-differences) section and follow the instructions.
+7. Run `<python> -m pip install -r requirements.txt` in the same command prompt as before, to install the requirements.
+8. Run `<python> snipe.py`; this will start the sniper. it should have a message about "accounts.txt not found | creating one." This means it was successful.
+9. Open the file that was created (`accounts.txt`) in notepad or another text editor.
+10. Place your account(s) in that file in the format `email:pass` or if the account has security questions `email:pass:answer1:answer2:answer3`
 ***
 ## MACOS USAGE
