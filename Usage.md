@@ -5,7 +5,7 @@ The difference between operating systems for this program is the command used to
 * `python3 -V`
 * `python3.8 -V`
 
-Whenever `<python>` is mentioned replace that with the one that worked **without the `-V`**. For example, if `python3 -V` worked for you replace `<python>` with `python3`
+Whenever `<python>` is mentioned replace that with the one that worked **without the `-V`**. For example, if `python3 -V` worked for you, replace `<python>` with `python3`
 If none of those work then you don't have python installed correctly. To fix this for windows, just uninstall and reinstall python but make sure to check "Add python 3.8.x to path" on the first screen.
 
 
