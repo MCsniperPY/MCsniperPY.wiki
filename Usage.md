@@ -1,4 +1,5 @@
 ## Operating System Differences
+**ignore this section until instructed**
 The difference between operating systems for this program is the command used to run and install the requirements. to check which command you need to use, run these commands until one returns something like `Python 3.8.x`:
 * `python -V`
 * `py -V`
@@ -8,8 +9,6 @@ The difference between operating systems for this program is the command used to
 Whenever `<python>` is mentioned replace that with the one that worked **without the `-V`**. For example, if `python3 -V` worked for you, replace `<python>` with `python3`
 If none of those work then you don't have python installed correctly. To fix this for windows, just uninstall and reinstall python but make sure to check "Add python 3.8.x to path" on the first screen.
 
-
-**This section is under construction**
 
 ## LINUX USAGE
 The Linux usage steps are written for Ubuntu 20.04. Different operating systems may have different steps. You should follow the Linux setup guide if you are configuring MCsniperPY on a VPS. You can buy VPS from Vultr using my (Kqzz's) [referral link](https://www.vultr.com/?ref=8671284-6G) for $100 free credit. You can also use any other VPS provider. If you choose to purchase a VPS, make sure to set up a root password rather than using SSH keys.
@@ -35,7 +34,7 @@ The Linux usage steps are written for Ubuntu 20.04. Different operating systems 
 10. Type `nano /etc/snipe/MCsniperPY/skin.txt`.
 11. Paste the image address and save the file.
 12. Type `nano /etc/snipe/MCsniperPY/accounts.txt`
-13. Add the account info into this file in the format `email:password:answer to security question 1:answer to security question 2:answer to security question 3`. If there are no security questions, you can simply write `email:password`. To add more than 1 account, add the second accounts info to the second line. You may add up to 30 accounts.
+13. Add the account info into this file in the format `email:password:answer to security question 1:answer to security question 2:answer to security question 3`. If there are no security questions, you can simply write `email:password`. To add more than 1 account, add the second account's info to the second line. You may add up to 30 accounts.
 14. Save and close the file.
 15. Type `cd /etc/snipe/MCsniperPY && python3 snipe.py` and follow the prompts.
 16. To snipe another name, just retype `cd /etc/snipe/MCsniperPY && python3 snipe.py`.
@@ -59,5 +58,7 @@ You can also watch a tutorial video that will give a brief overview of VPS setup
 ***
 ## WINDOWS USAGE
 The Windows usage steps are written for Windows 10. Different versions may have different steps.
+1. Install python 3.8.5 from [this link](https://www.python.org/downloads/) and git from [this link](https://git-scm.com/downloads)
+1. Open a Powershell or CMD window.
 ***
 ## MACOS USAGE
