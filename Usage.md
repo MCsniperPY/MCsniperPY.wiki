@@ -5,9 +5,11 @@ The difference between operating systems for this program is the command used to
 * `python3 -V`
 * `python3.8 -V`
 
-If none of those work then you don't have python installed correctly. To fix this for windows, just uninstall and reinstall python but make sure to check "add python 3.8.x to path" on the first screen.
+Whenever `<python>` is mentioned replace that with the one that worked **without the `-V`**. For example, if `python3 -V` worked for you replace `<python>` with `python3`
+If none of those work then you don't have python installed correctly. To fix this for windows, just uninstall and reinstall python but make sure to check "Add python 3.8.x to path" on the first screen.
 
-**this section is under construction**
+
+**This section is under construction**
 
 ## LINUX USAGE
 The Linux usage steps are written for Ubuntu 20.04. Different operating systems may have different steps. You should follow the Linux setup guide if you are configuring MCsniperPY on a VPS. You can buy VPS from Vultr using my (Kqzz's) [referral link](https://www.vultr.com/?ref=8671284-6G) for $100 free credit. You can also use any other VPS provider. If you choose to purchase a VPS, make sure to set up a root password rather than using SSH keys.
