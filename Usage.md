@@ -72,6 +72,8 @@ You can also watch a tutorial video that will give a brief overview of VPS setup
 
 ## WINDOWS USAGE
 
+### DO NOT USE YET
+
 The Windows usage steps are written for Windows 10. Different versions may have different steps.
 
 1. Install python 3.8.5 from [this link](https://www.python.org/downloads/) and git from [this link](https://git-scm.com/downloads).
