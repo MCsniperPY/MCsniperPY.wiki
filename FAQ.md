@@ -6,7 +6,7 @@
 
 Custom delay is how early the name-change requests start sending in milliseconds. For example: your target username became available at 13:55:10 and you set a 1000 delay, your requests would *send* at 13:55:09. It may look like they are sending late but that's because what you see is *receiving* requests and not *sending* requests. The sending of requests is not printed because it causes the sniper to be much slower.
 
-### Example of "Custom input"
+### Example of custom delay
 
 ![example of custom delay input](https://i.imgur.com/1IBMI4s.png)
 
