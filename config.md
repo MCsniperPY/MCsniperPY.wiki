@@ -10,7 +10,7 @@ The config.txt file has is so you are able to change specific settings with the 
 
 the syntax for the config.txt file is `key:value` separated by a newline. The order of these does not matter at all.
 
-## config.txt default options
+## config.txt required options
 
 config.txt comes with some default options. If you remove any of these the sniper **will break**.
 
@@ -23,6 +23,10 @@ config.txt comes with some default options. If you remove any of these the snipe
 - `auth_delay` Has to be a number with no decimal place. The time between accounts authenticating in ms.
 - `max_accs` Has to be a number with no decimal place. Maximum accounts used by the sniper.
 - `auto_link_namemc` Can either be `true` or `false` depending on if you want to automatically write the namemc linking code. **Not implemented**
+
+## config.txt optional options
+- `wh` You can have as many of these as you want. Put a discord webhook URL in here to announce it in your server.
+- `custom_announce` A custom announce code to announce your snipes in the MCsniperPY discord server. You'll be given this when you run the `>generate` command in the MCsniperPY discord server.
 
 ## Support
 
