@@ -25,7 +25,7 @@ config.txt comes with some default options. If you remove any of these the snipe
 - `auto_link_namemc` Can either be `true` or `false` depending on if you want to automatically write the namemc linking code. **Not implemented**
 
 ## config.txt optional options
-- `wh` You can have as many of these as you want. Put a discord webhook URL in here to announce it in your server.
+- `wh` You can have as many of these as you want. Put a discord webhook URL in here to announce your successful snipes in your server.
 - `custom_announce` A custom announce code to announce your snipes in the MCsniperPY discord server. You'll be given this when you run the `>generate` command in the MCsniperPY discord server.
 
 ## Support
