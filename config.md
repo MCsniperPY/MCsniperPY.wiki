@@ -1,6 +1,6 @@
 # Config File
 
-## THIS IS NOT RELEASE YET
+## THIS IS NOT RELEASED YET
 
 ## What is the config.txt file
 
