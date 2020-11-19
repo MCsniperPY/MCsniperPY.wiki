@@ -10,6 +10,10 @@ Custom delay is how early the name-change requests start sending in milliseconds
 
 ![example of custom delay input](https://i.imgur.com/1IBMI4s.png)
 
+
+## Why would you want the sniper to snipe before the name drops?
+You would use a delay because there is lag from other snipers attempting to snipe the same name as you. to "bypass" their lag you can attempt the snipe earlier, which is the point of delay.
+
 ## What delay do I use
 
 On 09/26/2020 the Mojang API (what the sniper uses to change the name) changed and reduced the number of requests per account to ~10. This means there is less lag than before.
