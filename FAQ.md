@@ -16,6 +16,6 @@ You would use a delay because there is lag from other snipers attempting to snip
 
 ## What delay do I use
 
-On 09/26/2020 the Mojang API (what the sniper uses to change the name) changed and reduced the number of requests per account to ~10. This means there is less lag than before.
+On 09/26/2020 the Mojang API (what the sniper uses to change the name) changed and reduced the number of requests per account to ~10. Since then the requests per account have been reduced even more to ~3. This means there is even less lag than before.
 There is not one delay you should use for all names and there is no way to *perfectly* predict a delay for any given name. A good starting point right now is a delay of 400.
 **Getting a good delay requires a lot of patience and learning.** *just joking, [this](https://youtu.be/dQw4w9WgXcQ) is the perfect delay.*
